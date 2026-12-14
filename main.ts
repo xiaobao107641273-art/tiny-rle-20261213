@@ -1,3 +1,3 @@
-let{readdirSync:a,readFileSync:b,writeFileSync:c}=require('fs')
-f=a('/input')[0]
-c('/output/'+f.slice(0,-2)+'out',(b('/input/'+f)+'').match(/[A-Z]+/g).map(x=>x.replace(/(.)\1*/g,m=>m.length+m[0])).join('\n'))
+let{readdirSync:x,readFileSync:y,writeFileSync:z}=require('fs')
+f=x('/input')[0]
+z('/output/'+f.slice(0,-2)+'out',(y('/input/'+f)+'').match(/[A-Z]+/g).map(s=>s.replace(/(.)\1*/g,m=>m.length+m[0])).join('\n'))
